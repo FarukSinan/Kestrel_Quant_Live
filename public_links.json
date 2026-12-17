@@ -1,0 +1,14 @@
+{
+  "brand": "KESTREL QUANT",
+  "subtitle": "28-Engine Systematic Intraday & Swing Portfolio · XAUUSD & NAS100",
+  "broker_server": "FusionMarkets-Demo",
+  "mt5_login": "627546",
+  "investor_password": "",
+  "forexfactory_url": "https://www.forexfactory.com/kestrelquant/282644",
+  "fxblue_url": "",
+  "telegram_url": "https://t.me/kestrelquant",
+  "telegram_reports_url": "https://t.me/kestrelquant/6",
+  "x_url": "https://x.com/kestrelquantfx",
+  "tradingview_url": "",
+  "report_pdf_file": "Kestrel_Quant_Report.pdf"
+}
