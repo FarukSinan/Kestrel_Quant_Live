@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17 16:54 UTC",
+  "updated_utc": "2026-12-17 16:56 UTC",
   "links": {
     "brand": "KESTREL QUANT",
     "subtitle": "28-Engine Systematic Intraday & Swing Portfolio · XAUUSD & NAS100",
@@ -21,8 +21,8 @@
     "currency": "USD",
     "initial_deposit": 100000.0,
     "balance": 102438.66,
-    "equity": 110109.12,
-    "floating_pl": 7670.46,
+    "equity": 110134.56,
+    "floating_pl": 7695.9,
     "net_profit": 2442.81,
     "return_pct": 2.44,
     "profit_factor": 1.26,
@@ -101,9 +101,9 @@
       "side": "SELL",
       "volume": 0.58,
       "open_px": 3688.08,
-      "cur_px": 3679.85,
+      "cur_px": 3679.2,
       "sl": 3688.03,
-      "profit": 477.34
+      "profit": 515.04
     },
     {
       "ticket": 701174696,
@@ -112,9 +112,9 @@
       "side": "SELL",
       "volume": 0.86,
       "open_px": 3668.83,
-      "cur_px": 3679.85,
+      "cur_px": 3679.2,
       "sl": 3680.77,
-      "profit": -947.72
+      "profit": -891.82
     },
     {
       "ticket": 701209516,
@@ -123,9 +123,9 @@
       "side": "SELL",
       "volume": 0.4,
       "open_px": 3669.76,
-      "cur_px": 3679.85,
+      "cur_px": 3679.2,
       "sl": 3694.98,
-      "profit": -403.6
+      "profit": -377.6
     },
     {
       "ticket": 701295386,
@@ -134,9 +134,9 @@
       "side": "BUY",
       "volume": 2.08,
       "open_px": 26826.46,
-      "cur_px": 27270.41,
+      "cur_px": 27266.41,
       "sl": 26662.38,
-      "profit": 923.42
+      "profit": 915.1
     },
     {
       "ticket": 701295431,
@@ -145,9 +145,9 @@
       "side": "BUY",
       "volume": 13.1,
       "open_px": 26832.84,
-      "cur_px": 27270.41,
+      "cur_px": 27266.41,
       "sl": 26832.84,
-      "profit": 5732.17
+      "profit": 5679.77
     },
     {
       "ticket": 701386355,
@@ -156,9 +156,9 @@
       "side": "BUY",
       "volume": 1.66,
       "open_px": 26983.59,
-      "cur_px": 27270.41,
+      "cur_px": 27266.41,
       "sl": 26983.59,
-      "profit": 476.12
+      "profit": 469.48
     },
     {
       "ticket": 701386390,
@@ -167,9 +167,9 @@
       "side": "BUY",
       "volume": 3.78,
       "open_px": 26978.71,
-      "cur_px": 27270.41,
+      "cur_px": 27266.41,
       "sl": 26978.71,
-      "profit": 1102.63
+      "profit": 1087.51
     },
     {
       "ticket": 701729910,
@@ -178,9 +178,9 @@
       "side": "BUY",
       "volume": 2.92,
       "open_px": 27164.21,
-      "cur_px": 27270.41,
+      "cur_px": 27266.41,
       "sl": 27164.21,
-      "profit": 310.1
+      "profit": 298.42
     }
   ],
   "recent_trades": [
