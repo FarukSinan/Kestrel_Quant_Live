@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 16:46 UTC",
+  "updated_utc": "2026-12-31 17:04 UTC",
   "links": {
     "brand": "KESTREL QUANT",
     "subtitle": "28-Engine Systematic Intraday & Swing Portfolio · XAUUSD & NAS100",
@@ -28,8 +28,6 @@
     "bt_net_r": 5.61,
     "live_net_r": 4.12,
     "delta_r": -1.49,
-    "avg_slip_r": -0.0092,
-    "med_slip_r": -0.0005,
     "avg_lat_s": 0.91,
     "med_lat_s": 0.68
   },
@@ -39,8 +37,8 @@
     "currency": "USD",
     "initial_deposit": 100000.0,
     "balance": 103041.88,
-    "equity": 104577.77,
-    "floating_pl": 1535.89,
+    "equity": 104673.01,
+    "floating_pl": 1631.13,
     "net_profit": 3041.88,
     "return_pct": 3.04,
     "profit_factor": 1.09,
@@ -209,9 +207,9 @@
       "side": "SELL",
       "volume": 2.4,
       "open_px": 27363.26,
-      "cur_px": 27165.31,
+      "cur_px": 27161.18,
       "sl": 27363.26,
-      "profit": 475.08
+      "profit": 484.99
     },
     {
       "ticket": 721751494,
@@ -220,9 +218,9 @@
       "side": "SELL",
       "volume": 1.95,
       "open_px": 27306.51,
-      "cur_px": 27165.31,
+      "cur_px": 27161.18,
       "sl": 27306.51,
-      "profit": 275.34
+      "profit": 283.39
     },
     {
       "ticket": 721751540,
@@ -231,9 +229,9 @@
       "side": "SELL",
       "volume": 2.15,
       "open_px": 27306.63,
-      "cur_px": 27165.31,
+      "cur_px": 27161.18,
       "sl": 27466.51,
-      "profit": 303.84
+      "profit": 312.72
     },
     {
       "ticket": 721798560,
@@ -242,9 +240,9 @@
       "side": "SELL",
       "volume": 10.11,
       "open_px": 27237.88,
-      "cur_px": 27165.31,
+      "cur_px": 27161.18,
       "sl": 27237.88,
-      "profit": 733.68
+      "profit": 775.44
     },
     {
       "ticket": 721939350,
@@ -253,9 +251,9 @@
       "side": "SELL",
       "volume": 3.87,
       "open_px": 27125.88,
-      "cur_px": 27165.31,
+      "cur_px": 27161.18,
       "sl": 27219.51,
-      "profit": -152.59
+      "profit": -136.61
     },
     {
       "ticket": 721939490,
@@ -264,9 +262,9 @@
       "side": "SELL",
       "volume": 2.58,
       "open_px": 27126.76,
-      "cur_px": 27165.31,
+      "cur_px": 27161.18,
       "sl": 27263.7,
-      "profit": -99.46
+      "profit": -88.8
     }
   ],
   "recent_trades": [
