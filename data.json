@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 17:04 UTC",
+  "updated_utc": "2026-12-31 20:58 UTC",
   "links": {
     "brand": "KESTREL QUANT",
     "subtitle": "28-Engine Systematic Intraday & Swing Portfolio · XAUUSD & NAS100",
@@ -19,52 +19,52 @@
   "parity": {
     "window_start": "2026-12-14",
     "window_end": "2026-12-31",
-    "n_bt": 93,
-    "n_live": 91,
-    "n_matched": 91,
+    "n_bt": 100,
+    "n_live": 98,
+    "n_matched": 98,
     "n_missed": 2,
     "n_extra": 0,
-    "match_pct": 97.8,
-    "bt_net_r": 5.61,
-    "live_net_r": 4.12,
-    "delta_r": -1.49,
-    "avg_lat_s": 0.91,
-    "med_lat_s": 0.68
+    "match_pct": 98.0,
+    "bt_net_r": 5.39,
+    "live_net_r": 3.65,
+    "delta_r": -1.74,
+    "avg_lat_s": 0.86,
+    "med_lat_s": 0.58
   },
   "account": {
     "login": 627546,
     "server": "FusionMarkets-Demo",
     "currency": "USD",
     "initial_deposit": 100000.0,
-    "balance": 103041.88,
-    "equity": 104673.01,
-    "floating_pl": 1631.13,
-    "net_profit": 3041.88,
-    "return_pct": 3.04,
-    "profit_factor": 1.09,
-    "win_rate": 34.1,
-    "total_trades": 91,
-    "wins": 31,
-    "losses": 49,
-    "breakeven": 11,
+    "balance": 102525.83,
+    "equity": 102525.83,
+    "floating_pl": 0.0,
+    "net_profit": 2525.83,
+    "return_pct": 2.53,
+    "profit_factor": 1.07,
+    "win_rate": 34.7,
+    "total_trades": 98,
+    "wins": 34,
+    "losses": 52,
+    "breakeven": 12,
     "max_dd_usd": 10941.54,
     "max_dd_pct": 9.98,
-    "open_count": 6
+    "open_count": 0
   },
   "assets": {
     "NAS100": {
-      "trades": 47,
-      "wins": 18,
-      "win_rate": 38.3,
-      "net_usd": 4040.44,
-      "profit_factor": 1.26
+      "trades": 53,
+      "wins": 21,
+      "win_rate": 39.6,
+      "net_usd": 3863.13,
+      "profit_factor": 1.24
     },
     "XAUUSD": {
-      "trades": 44,
+      "trades": 45,
       "wins": 13,
-      "win_rate": 29.5,
-      "net_usd": -998.56,
-      "profit_factor": 0.95
+      "win_rate": 28.9,
+      "net_usd": -1337.3,
+      "profit_factor": 0.93
     }
   },
   "daily": [
@@ -190,84 +190,108 @@
     },
     {
       "day": "2026-12-31",
-      "net_usd": -4057.73,
-      "cum_balance": 103041.88,
-      "cum_pct": 3.04,
-      "trades": 6,
-      "wins": 0,
-      "xau_usd": -3096.67,
-      "nas_usd": -961.06
+      "net_usd": -4573.78,
+      "cum_balance": 102525.83,
+      "cum_pct": 2.53,
+      "trades": 13,
+      "wins": 3,
+      "xau_usd": -3435.41,
+      "nas_usd": -1138.37
     }
   ],
-  "open_positions": [
+  "open_positions": [],
+  "recent_trades": [
     {
       "ticket": 721588039,
-      "time": "2026-12-31 16:45",
+      "open_time": "2026-12-31 16:45",
+      "close_time": "2026-12-31 22:55",
+      "day": "2026-12-31",
       "symbol": "NAS100",
       "side": "SELL",
       "volume": 2.4,
-      "open_px": 27363.26,
-      "cur_px": 27161.18,
-      "sl": 27363.26,
-      "profit": 484.99
+      "entry_px": 27363.26,
+      "exit_px": 27244.68,
+      "net_usd": 284.59,
+      "balance_after": 102525.83
     },
     {
       "ticket": 721751494,
-      "time": "2026-12-31 17:25",
+      "open_time": "2026-12-31 17:25",
+      "close_time": "2026-12-31 22:55",
+      "day": "2026-12-31",
       "symbol": "NAS100",
       "side": "SELL",
       "volume": 1.95,
-      "open_px": 27306.51,
-      "cur_px": 27161.18,
-      "sl": 27306.51,
-      "profit": 283.39
+      "entry_px": 27306.51,
+      "exit_px": 27244.68,
+      "net_usd": 120.57,
+      "balance_after": 102241.24
     },
     {
       "ticket": 721751540,
-      "time": "2026-12-31 17:25",
+      "open_time": "2026-12-31 17:25",
+      "close_time": "2026-12-31 22:55",
+      "day": "2026-12-31",
       "symbol": "NAS100",
       "side": "SELL",
       "volume": 2.15,
-      "open_px": 27306.63,
-      "cur_px": 27161.18,
-      "sl": 27466.51,
-      "profit": 312.72
+      "entry_px": 27306.63,
+      "exit_px": 27244.68,
+      "net_usd": 133.19,
+      "balance_after": 102120.67
     },
     {
-      "ticket": 721798560,
-      "time": "2026-12-31 17:40",
-      "symbol": "NAS100",
-      "side": "SELL",
-      "volume": 10.11,
-      "open_px": 27237.88,
-      "cur_px": 27161.18,
-      "sl": 27237.88,
-      "profit": 775.44
-    },
-    {
-      "ticket": 721939350,
-      "time": "2026-12-31 18:30",
-      "symbol": "NAS100",
-      "side": "SELL",
-      "volume": 3.87,
-      "open_px": 27125.88,
-      "cur_px": 27161.18,
-      "sl": 27219.51,
-      "profit": -136.61
+      "ticket": 722157933,
+      "open_time": "2026-12-31 20:10",
+      "close_time": "2026-12-31 22:55",
+      "day": "2026-12-31",
+      "symbol": "XAUUSD",
+      "side": "BUY",
+      "volume": 0.33,
+      "entry_px": 3581.97,
+      "exit_px": 3571.75,
+      "net_usd": -338.74,
+      "balance_after": 101987.48
     },
     {
       "ticket": 721939490,
-      "time": "2026-12-31 18:30",
+      "open_time": "2026-12-31 18:30",
+      "close_time": "2026-12-31 22:16",
+      "day": "2026-12-31",
       "symbol": "NAS100",
       "side": "SELL",
       "volume": 2.58,
-      "open_px": 27126.76,
-      "cur_px": 27161.18,
-      "sl": 27263.7,
-      "profit": -88.8
-    }
-  ],
-  "recent_trades": [
+      "entry_px": 27126.76,
+      "exit_px": 27263.7,
+      "net_usd": -353.31,
+      "balance_after": 102325.48
+    },
+    {
+      "ticket": 721798560,
+      "open_time": "2026-12-31 17:40",
+      "close_time": "2026-12-31 22:11",
+      "day": "2026-12-31",
+      "symbol": "NAS100",
+      "side": "SELL",
+      "volume": 10.11,
+      "entry_px": 27237.88,
+      "exit_px": 27237.88,
+      "net_usd": 0.0,
+      "balance_after": 102678.79
+    },
+    {
+      "ticket": 721939350,
+      "open_time": "2026-12-31 18:30",
+      "close_time": "2026-12-31 21:56",
+      "day": "2026-12-31",
+      "symbol": "NAS100",
+      "side": "SELL",
+      "volume": 3.87,
+      "entry_px": 27125.88,
+      "exit_px": 27219.51,
+      "net_usd": -362.35,
+      "balance_after": 102678.79
+    },
     {
       "ticket": 721588091,
       "open_time": "2026-12-31 16:45",
@@ -956,97 +980,6 @@
       "exit_px": 27310.84,
       "net_usd": -359.4,
       "balance_after": 106035.95
-    },
-    {
-      "ticket": 703899091,
-      "open_time": "2026-12-18 16:45",
-      "close_time": "2026-12-18 16:58",
-      "day": "2026-12-18",
-      "symbol": "NAS100",
-      "side": "BUY",
-      "volume": 10.92,
-      "entry_px": 27430.12,
-      "exit_px": 27330.73,
-      "net_usd": -1085.34,
-      "balance_after": 106395.35
-    },
-    {
-      "ticket": 703899127,
-      "open_time": "2026-12-18 16:45",
-      "close_time": "2026-12-18 16:56",
-      "day": "2026-12-18",
-      "symbol": "NAS100",
-      "side": "BUY",
-      "volume": 12.07,
-      "entry_px": 27433.49,
-      "exit_px": 27343.43,
-      "net_usd": -1087.02,
-      "balance_after": 107482.69
-    },
-    {
-      "ticket": 703694014,
-      "open_time": "2026-12-18 15:35",
-      "close_time": "2026-12-18 15:46",
-      "day": "2026-12-18",
-      "symbol": "XAUUSD",
-      "side": "SELL",
-      "volume": 1.2,
-      "entry_px": 3638.37,
-      "exit_px": 3647.41,
-      "net_usd": -1090.2,
-      "balance_after": 108569.71
-    },
-    {
-      "ticket": 701386390,
-      "open_time": "2026-12-17 16:50",
-      "close_time": "2026-12-17 22:54",
-      "day": "2026-12-17",
-      "symbol": "NAS100",
-      "side": "BUY",
-      "volume": 3.78,
-      "entry_px": 26978.71,
-      "exit_px": 27324.66,
-      "net_usd": 1307.69,
-      "balance_after": 109661.19
-    },
-    {
-      "ticket": 701386355,
-      "open_time": "2026-12-17 16:50",
-      "close_time": "2026-12-17 22:54",
-      "day": "2026-12-17",
-      "symbol": "NAS100",
-      "side": "BUY",
-      "volume": 1.66,
-      "entry_px": 26983.59,
-      "exit_px": 27326.41,
-      "net_usd": 569.08,
-      "balance_after": 108353.5
-    },
-    {
-      "ticket": 701729910,
-      "open_time": "2026-12-17 18:15",
-      "close_time": "2026-12-17 21:31",
-      "day": "2026-12-17",
-      "symbol": "NAS100",
-      "side": "BUY",
-      "volume": 2.92,
-      "entry_px": 27164.21,
-      "exit_px": 27257.63,
-      "net_usd": 272.79,
-      "balance_after": 107784.42
-    },
-    {
-      "ticket": 701295386,
-      "open_time": "2026-12-17 16:35",
-      "close_time": "2026-12-17 20:03",
-      "day": "2026-12-17",
-      "symbol": "NAS100",
-      "side": "BUY",
-      "volume": 2.08,
-      "entry_px": 26826.46,
-      "exit_px": 27318.7,
-      "net_usd": 1023.86,
-      "balance_after": 107511.63
     }
   ]
 }
